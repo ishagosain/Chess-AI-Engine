@@ -1,7 +1,6 @@
 ## Basic Chess AI Engine
-Written using Python 3.
-
 Uses the Alpha-Beta algorithm to search for the best move.
+
 ## Getting started
 Download the repo and install the numpy dependency:
 ```
